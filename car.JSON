@@ -1,0 +1,186 @@
+[
+    {
+        "id" : 1,
+        "title" :"Huracan Evo",
+        "image" : "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lamborghini/Huracan-EVO/10643/1690010999692/side-view-(left)-90.jpg",
+        "color" :"Red",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$1000000 000"
+    },
+    {
+        "id" : 2,
+        "title" :"Huracan Evo Spyder",
+        "image" : "https://vitessesupercars.co.uk/images/lamborghini_huracan_evo_spyder_green1.jpg",
+        "color" :"Green",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$1100000 000"
+    },
+    {
+        "id" : 3,
+        "title" :"Huracan Evo Rwd",
+        "image" : "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/huracan/evo_rwd/2023/03_06_refresh/hura_evo_rwd_over_01_m.jpg",
+        "color" :"Skyblue",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$1200000 000"
+    },
+    {
+        "id" : 4,
+        "title" :"Huracan Evo Rwd Spyder",
+        "image" : "https://www.bentleylongisland.com/imagetag/2702/14/l/New-2020-Lamborghini-Huracan-EVO-RWD-Spyder-1598913158.jpg",
+        "color" :"Black",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$1300000 000"
+    },
+    {
+        "id" : 5,
+        "title" :"Huracan Sto",
+        "image" : "https://pictures.dealer.com/l/lamborghinidallas/1640/240f8d8b6590ae0d51420d1b0de7151ex.jpg?impolicy=downsize_bkpt&w=410",
+        "color" :"Skyblue",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$2000000 000"
+    },
+    {
+        "id" : 6,
+        "title" :"Aventador S",
+        "image" : "https://static.wixstatic.com/media/206e63_066777adeec548319e36ffcb935b0970~mv2.jpg/v1/fill/w_640,h_480,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/206e63_066777adeec548319e36ffcb935b0970~mv2.jpg",
+        "color" :"Red",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$2300000 000"
+    },
+    {
+        "id" : 7,
+        "title" :"Aventador S Roadster",
+        "image" : "https://www.lamborghinilongisland.com/imagetag/2234/9/l/New-2019-Lamborghini-Aventador-S-Roadster-1541449686.jpg",
+        "color" :"White",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$2600000 000"
+    },
+    {
+        "id" : 8,
+        "title" :"SVJ Aventador",
+        "image" : "https://cdn.dealeraccelerate.com/pinnacle/1/433/25424/1920x1440/2021-lamborghini-aventador-svj-roadster",
+        "color" :"Green",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$2300000 000"
+    },
+    {
+        "id" : 9,
+        "title" :"Aventador SVJ Roadster",
+        "image" : "https://blog.dupontregistry.com/wp-content/uploads/2019/03/aventador-svj-roadster-11.jpg",
+        "color" :"Chocolate",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$2600000 000"
+    },
+    {
+        "id" : 10,
+        "title" :"Sian FKP 37",
+        "image" : "https://spots.ag/2025/01/04/lamborghini-sian-fkp-37-5ee00-c692704012025182617_1.jpg",
+        "color" :"Black and white",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$2600000 000"
+    },
+    {
+        "id" : 11,
+        "title" :"Sian Roadster",
+        "image" : "https://www.thesupercarblog.com/wp-content/uploads/2025/01/Used-2021-Lamborghini-Sian-Roadster-for-sale-USA-1.jpg",
+        "color" :"Green",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$5000000 000 000"
+    },
+    {
+        "id" : 12,
+        "title" :"URUS",
+        "image" : "https://i.ytimg.com/vi/yqV-IBN2iB4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDOyBOorsexH50YVrwt6iYdo0Qnsg",
+        "color" :"Blue",
+        "description" : "The Best Car Lamborghini ",
+        "price" : "$3600000  000"
+    },
+    {
+        "id" : 13,
+        "title" :"ferrari portofino",
+        "image" : "https://hips.hearstapps.com/hmg-prod/images/img-1487-jpg-1625841438.jpg?crop=0.529xw:0.793xh;0.116xw,0.207xh&resize=1200:*",
+        "color" :"Red",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$3000000  000"
+    },
+    {
+        "id" : 14,
+        "title" :"ferrari sf90 stradale",
+        "image" : "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Ferrari_SF90_Stradale_4.jpg/1200px-Ferrari_SF90_Stradale_4.jpg",
+        "color" :"White",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$3600000  000"
+    },
+    {
+        "id" : 15,
+        "title" :"Laferrari",
+        "image" : "https://cdn.prod.website-files.com/662e6423ff88861916362956/67ec0e22582cb537b2a8e438_gallery_image_17-1743523353340.webp",
+        "color" :"Red",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$40 million"
+    },
+    {
+        "id" : 16,
+        "title" :"Ferrari roma",
+        "image" : "https://i.ytimg.com/vi/f3hiGdmCnl0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLC4HVxo9C7m2Lw7A5Ia0aUyTOvz6Q",
+        "color" :"Black",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$16 million"
+    },
+    {
+        "id" : 17,
+        "title" :"Ferrari purosangue",
+        "image" : "https://www.thedrive.com/wp-content/uploads/2023/07/10/DSC04420-copy.jpg?quality=85",
+        "color" :"Blue",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$10 million"
+    },
+    {
+        "id" : 18,
+        "title" :" 812 superfast",
+        "image" : "https://lirp.cdn-website.com/4a669a9b/dms3rep/multi/opt/1.1-edited-Partial-Nose-Protection-640w.jpg",
+        "color" :"Pink",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$60 million"
+    },
+    {
+        "id" : 19,
+        "title" :" 488 pista",
+        "image" : "https://www.gallery-aaldering.com/wp-content/uploads/2025/02/ferrari-488-pista-spider-340-kilometers-2021.jpg",
+        "color" :"Yello",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$10 million"
+    },
+    {
+        "id" : 20,
+        "title" :" FXXK EVO",
+        "image" : "https://www.amalgamcollection.com/cdn/shop/products/1_6fe53b47-a9ae-4a71-98a0-02240c2e110d_4000x2677_crop_center.jpg?v=1706096466",
+        "color" :"White",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$70 million"
+    },
+    {
+        "id" : 21,
+        "title" :"F40",
+        "image" : "https://libertywalk.co.jp/wp-content/uploads/2025/02/F40-Liberty-walk5.jpg",
+        "color" :"White",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$60 million"
+    },
+    {
+        "id" : 22,
+        "title" :"F50",
+        "image" : "https://preview.redd.it/black-ferrari-f50-is-a-masterpiece-1920-1080-v0-nbr59k0xiq891.jpg?width=1080&crop=smart&auto=webp&s=560188f0a1ea8e9a0bb14873713c2e1995cb1ed9",
+        "color" :"Black",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$60 million"
+    },
+    {
+        "id" : 23,
+        "title" :"Enzo",
+        "image" : "https://assets.adac.de/image/upload/v1/Autodatenbank/Fahrzeugbilder/im01065-1-ferrari-enzo.jpg",
+        "color" :"Red",
+        "description" : "The Best Car Ferrari ",
+        "price" : "$90 million"
+    }
+]
